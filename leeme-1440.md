@@ -2,6 +2,8 @@
 - **Alumno:** Marco Morquecho
 - **Número de Control (NC):** 1440
 - **Número de Lista:** 43 (Ejercicio No. 43: Detección de deserción escolar universitaria)
+## univercidad
+![alt text](image-2.png)
 - **Código Principal:** [`detector_desercion-1440.py`](./detector_desercion-1440.py)
 - **Dataset Generado:** [`datos-1440/desercion_escolar-1440.csv`](./datos-1440/desercion_escolar-1440.csv)
 
