@@ -113,6 +113,7 @@ for asist_u, tareas_u in [(42.0, 29.0), (93.0, 91.0), (51.0, 36.0), (87.0, 86.0)
     estado_u, conf_u = evaluar_alumno(asist_u, tareas_u)
     print(f'Consulta -> Asistencia: {asist_u}% | Tareas: {tareas_u}% => {estado_u} (Confianza: {conf_u:.2f}%)')
 
+print("Marco morquecho NC 1440")
 # ===========================================================================
 # Alumno: Marco Morquecho | NC: 1440 | Lista: 43
 # Fin del archivo detector_desercion-1440.py
